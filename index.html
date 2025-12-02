@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        p {
+            font-size: 16px;
+            padding: 70px;
+            border: 2px solid green;
+            margin: 100px;
+            width: 150px;
+        }
+
+        .highlight {
+            background-color: yellow;
+        }
+
+        #header {
+            font-weight: bold;
+        }
+
+        article p {
+            color: #333;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        h1::before {
+            content: "⭐ ";
+        }
+
+        h1 {
+            background-color: blue;
+            color: pink;
+        }
+    </style>
+</head>
+<body>
+    <h1>This is a heading</h1>
+    
+    <div id="header">
+        <p>This is a paragraph in the header</p>
+    </div>
+    
+    <p class="highlight">This paragraph is highlighted</p>
+    
+    <article>
+        <p>This is a paragraph inside an article</p>
+    </article>
+  
+</body>
+</html>
